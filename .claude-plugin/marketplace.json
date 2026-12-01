@@ -1,0 +1,5 @@
+{
+  "name": "lluvia-matrix",
+  "owner": { "name": "Athonix" },
+  "plugins": [{ "name": "lluvia-matrix", "source": "./", "description": "Tema de lluvia digital verde para la app de Claude" }]
+}
